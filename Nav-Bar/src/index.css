@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navBar {
+  background-color: #333;
+  padding: 0 20px;
+}
+
+.navBar > ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+}
+
+.navItem {
+  position: relative;
+}
+
+.navItem a,
+.navItem button {
+  display: block;
+  padding: 16px 20px;
+  color: white;
+  text-decoration: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.navItem a:hover,
+.navItem button:hover {
+  background-color: #555;
+}
+
+.sub-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #444;
+  list-style: none;
+  min-width: 150px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.navItem:hover .sub-menu {
+  display: block;
+}
+
+.sub-menu li a {
+  padding: 12px 20px;
+  white-space: nowrap;
+}
